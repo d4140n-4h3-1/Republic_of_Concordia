@@ -525,9 +525,9 @@
             <div class="home-page">
                 <section class="hero">
                     <div>
-                        <p class="hero-kicker">A fictional nation · Draft in progress</p>
+                        <p class="hero-kicker">A model constitution · Draft in progress</p>
                         <h1>Democratic Republic of Concordia</h1>
-                        <p class="hero-lede">The Constitution and laws of an imagined republic, written as worldbuilding. Read the ten Articles, the bills drafted under them, the acts on education and the economy, the cases decided under them, and a guide to adapting it. Every citation links to the provision it names.</p>
+                        <p class="hero-lede">A model constitution for new countries, worked out for an imagined republic, Concordia. Read the ten Articles, the bills drafted under them, the acts on education and the economy, the cases decided under them, and a guide to adapting it. Every citation links to the provision it names.</p>
                         <div class="hero-actions">
                             ${first ? `<a class="button primary" href="${route(first)}">Start reading</a>` : ""}
                             ${article1 ? `<a class="button" href="${route(article1)}">Article I: Rights</a>` : ""}
