@@ -1,8 +1,8 @@
-# A Constitution for Concordia (Fictional Draft)
+# A Constitution for Concordia (Model Constitution)
 
 ![Flag](constitution/1c39deb5-4efc-4ec9-a588-920318794957.png)
 
-This is a fictional constitution: the founding document of Concordia, an imagined nation, modeled on the Constitution of the United States and written as worldbuilding. It is a draft in progress. It is not legal advice and it does not propose real legislation.
+This is a model constitution, written for an imagined country, Concordia, and offered as a starting point for new countries. It is modeled on the Constitution of the United States. It has never been adopted. It is a draft in progress and is not legal advice.
 
 The repository has six parts:
 
